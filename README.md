@@ -27,8 +27,10 @@ Remote · Americas timezones (UTC−4) · English / Spanish / Portuguese
 
 | Product | What it is | |
 |---------|-----------|---|
-| [MeMio](https://github.com/luxbase/memio) | Multilingual event and memory-page SaaS — Astro on Cloudflare Pages, R2, encryption | public repo |
-| [Luna QR](https://github.com/luxbase/luna-qr) | Privacy-first QR code generator — static frontend, no tracking | MIT |
+| [Qualis Studio](https://luxbase.github.io/qs/) | AI visual transformation for real-estate listings — digital staging, photo optimization, premium visual assets | live |
+| [MeMio](https://memio.pages.dev/) | Multilingual event and memory-page SaaS — Astro on Cloudflare Pages, R2, encryption | live · [repo](https://github.com/luxbase/memio) |
+| [OpenListing](https://openlisting.pages.dev/) | Free community marketplace connecting people to housing and goods | live |
+| [Aither](https://luxbase.github.io/Aither/) | QR-to-video guides and digital signage tool — QR code manager for physical spaces | live |
 
 ---
 

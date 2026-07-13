@@ -14,16 +14,17 @@ Remote · Americas timezones (UTC−4) · English / Spanish / Portuguese
 
 ---
 
-### Dev tools
+### Dev tools (Boring CO.)
 
 | Tool | What it does | Status |
 |------|--------------|--------|
 | [SecGate](https://www.npmjs.com/package/@stelnyx/secgate) | One-command security gate — aggregates Semgrep, Gitleaks, OSV-Scanner, Trivy and npm audit into one deterministic report and a CI exit code | `npx @stelnyx/secgate` · MIT |
 | [ApiGate](https://www.npmjs.com/package/@stelnyx/apigate) | Static API surface auditor — enumerates endpoints across Express / Fastify / NestJS, classifies auth posture, diffs against OpenAPI. No running server | `npx @stelnyx/apigate` · MIT |
-| LuxScope | Codebase intelligence scanner — deterministic 0–100 score, risk-ranked files, architecture map, handoff docs. Local-first | private · available on request |
-| LuxFaber | Agent-readiness (AEO) scanner — scores how well AI agents can crawl and operate a site | private · available on request |
+| LuxScope | Codebase intelligence scanner — deterministic 0–100 score, risk-ranked files, architecture map, handoff docs. Local-first [Stelnyx](https://stelnyx.com/)| private · available on request |
+| LuxFaber | Agent-readiness (AEO) scanner — scores how well AI agents can crawl and operate a site [Stelnyx](https://stelnyx.com/) | private · available on request |
+| LuxAbility | Web accessibility scanner. Detects WCAG issues, surfaces barriers and prioritizes fixes for more inclusive digital experiences. [Stelnyx](https://stelnyx.com/) | private · available on request |
 
-### Products
+### Products (Fun CO.)
 
 | Product | What it is | |
 |---------|-----------|---|
